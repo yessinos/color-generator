@@ -1,0 +1,53 @@
+.navbar-brand  {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 1px;
+
+  /* Gradient */
+  background: linear-gradient(
+    270deg,
+    #ff0080,
+    #7928ca,
+    #2afadf,
+    #00ff87
+  );
+  background-size: 600% 600%;
+
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+
+  animation: gradientMove 6s ease infinite;
+
+
+  text-shadow:
+    0 0 10px rgba(255, 0, 128, 0.3),
+    0 0 20px rgba(121, 40, 202, 0.3);
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+
+#colorbox{
+    width: 300px;
+    height: 300px;
+    border: 10px solid rgba(0, 0, 0, 0.237);
+    border-radius: 15px;
+}
